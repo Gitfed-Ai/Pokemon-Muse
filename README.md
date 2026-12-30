@@ -14,6 +14,16 @@ Pokémon Muse is route stop 1 in Pokemon MuseAi Community by Git-FED. New featur
 
 ![Pokémon Muse cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon Muse gallery card](assets/gallery.svg)
+
+![Pokémon Muse hub proof](assets/proof-hub.svg)
+
+![Pokémon Muse town map proof](assets/proof-town-map.svg)
+
+![Pokémon Muse trainer card proof](assets/proof-trainer-card.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
